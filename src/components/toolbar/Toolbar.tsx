@@ -68,7 +68,7 @@ export function Toolbar({ children, top, bottom }: Props) {
     <FloatingWindow
       withBorder
       shadow="md"
-      radius="md"
+      radius="lg"
       p={8}
       ref={toolbar}
       initialPosition={{ top: minTop, left: 0 }}

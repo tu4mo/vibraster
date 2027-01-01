@@ -1,10 +1,14 @@
 import "@mantine/core/styles.css";
 import "@mantine/dropzone/styles.css";
 import {
+  ActionBar,
   ActionIcon,
   Button,
+  Checkbox,
   type CSSVariablesResolver,
   MantineProvider,
+  Modal,
+  Popover,
   createTheme,
 } from "@mantine/core";
 import { StrictMode } from "react";
@@ -18,8 +22,11 @@ const isGreySubtle = (props: { variant?: string; color?: string }) =>
 
 const theme = createTheme({
   primaryColor: "blue",
-  defaultRadius: "sm",
+  // Small things (swatches, checkboxes) use sm, controls md, and the panels holding them lg.
+  defaultRadius: "md",
+  radius: { sm: "0.375rem" },
   components: {
+    ActionBar: ActionBar.extend({ defaultProps: { radius: "lg" } }),
     ActionIcon: ActionIcon.extend({
       vars: (_theme, props) => ({
         root: isGreySubtle(props) ? { "--ai-hover": "var(--hover-bg)" } : {},
@@ -30,6 +37,10 @@ const theme = createTheme({
         root: isGreySubtle(props) ? { "--button-hover": "var(--hover-bg)" } : {},
       }),
     }),
+    // At md a checkbox would look like a radio button.
+    Checkbox: Checkbox.extend({ defaultProps: { radius: "sm" } }),
+    Modal: Modal.extend({ defaultProps: { radius: "lg" } }),
+    Popover: Popover.extend({ defaultProps: { radius: "lg" } }),
   },
 });
 
