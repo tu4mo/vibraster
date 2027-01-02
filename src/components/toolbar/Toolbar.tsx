@@ -1,6 +1,7 @@
+import { GripHorizontalIcon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
 import { Center, FloatingWindow, Stack } from "@mantine/core";
 import { type SetFloatingWindowPosition, clamp } from "@mantine/hooks";
-import { IconGripHorizontal } from "@tabler/icons-react";
 import { useLayoutEffect, useRef } from "react";
 
 import { useEdgeAnchor } from "./useEdgeAnchor.ts";
@@ -84,7 +85,7 @@ export function Toolbar({ children, top, bottom }: Props) {
     >
       <Stack gap={4} align="center">
         <Center className={classes.grip} c="dimmed" w={34} h={12} aria-hidden>
-          <IconGripHorizontal size={14} />
+          <HugeiconsIcon icon={GripHorizontalIcon} size={14} strokeWidth={2} />
         </Center>
         {children}
       </Stack>

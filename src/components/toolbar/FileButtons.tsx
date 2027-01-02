@@ -1,4 +1,4 @@
-import { IconDeviceFloppy, IconFilePlus, IconFolderOpen } from "@tabler/icons-react";
+import { FloppyDiskIcon, FilePlusIcon, FolderOpenIcon } from "@hugeicons/core-free-icons";
 
 import { ToolbarButton } from "./ToolbarButton.tsx";
 import { ToolbarGroup } from "./ToolbarGroup.tsx";
@@ -15,12 +15,12 @@ export function FileButtons({ hasImage, onNew, onOpen, onSave }: Props) {
   return (
     <ToolbarGroup label="File">
       {/* No ⌘N: Chrome reserves it for a new window and pages can't override it. */}
-      <ToolbarButton label="New image" icon={IconFilePlus} onClick={onNew} />
-      <ToolbarButton label="Open" shortcut="⌘O" icon={IconFolderOpen} onClick={onOpen} />
+      <ToolbarButton label="New image" icon={FilePlusIcon} onClick={onNew} />
+      <ToolbarButton label="Open" shortcut="⌘O" icon={FolderOpenIcon} onClick={onOpen} />
       <ToolbarButton
         label="Save as PNG"
         shortcut="⌘S"
-        icon={IconDeviceFloppy}
+        icon={FloppyDiskIcon}
         onClick={onSave}
         disabled={!hasImage}
       />

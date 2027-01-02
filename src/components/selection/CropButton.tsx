@@ -1,5 +1,6 @@
+import { CropIcon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
 import { Button } from "@mantine/core";
-import { IconCrop } from "@tabler/icons-react";
 
 import type { Editor } from "../../editor/Editor.ts";
 
@@ -10,7 +11,7 @@ export function CropButton({ editor }: { editor: Editor }) {
       variant="subtle"
       color="gray"
       size="compact-sm"
-      leftSection={<IconCrop size={16} />}
+      leftSection={<HugeiconsIcon icon={CropIcon} size={16} strokeWidth={2} />}
       onClick={() => editor.cropToSelection()}
     >
       Crop

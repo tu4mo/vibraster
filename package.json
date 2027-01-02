@@ -11,10 +11,11 @@
     "prepare": "vp config"
   },
   "dependencies": {
+    "@hugeicons/core-free-icons": "^4.5.2",
+    "@hugeicons/react": "^1.1.11",
     "@mantine/core": "^9.7.3",
     "@mantine/dropzone": "^9.7.3",
     "@mantine/hooks": "^9.7.3",
-    "@tabler/icons-react": "^3.64.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

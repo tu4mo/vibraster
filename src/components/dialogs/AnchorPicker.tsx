@@ -1,5 +1,6 @@
+import { CircleIcon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
 import { ActionIcon, Input, SimpleGrid } from "@mantine/core";
-import { IconPointFilled } from "@tabler/icons-react";
 
 import type { Anchor } from "../../editor/canvas.ts";
 
@@ -27,7 +28,7 @@ export function AnchorPicker({ value, onChange }: Props) {
               aria-pressed={selected}
               onClick={() => onChange([col, row])}
             >
-              {selected && <IconPointFilled size={14} />}
+              {selected && <HugeiconsIcon icon={CircleIcon} size={8} fill="currentColor" />}
             </ActionIcon>
           );
         })}

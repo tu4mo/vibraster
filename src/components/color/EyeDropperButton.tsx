@@ -1,6 +1,7 @@
+import { ColorPickerIcon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
 import { ActionIcon } from "@mantine/core";
 import { useEyeDropper } from "@mantine/hooks";
-import { IconColorPicker } from "@tabler/icons-react";
 
 import { Tip } from "../ui/Tip.tsx";
 
@@ -17,7 +18,7 @@ export function EyeDropperButton({ onPick }: { onPick: (color: string) => void }
   return (
     <Tip label="Pick color from screen">
       <ActionIcon variant="default" aria-label="Pick color from screen" onClick={pickFromScreen}>
-        <IconColorPicker size={16} />
+        <HugeiconsIcon icon={ColorPickerIcon} size={16} strokeWidth={2} />
       </ActionIcon>
     </Tip>
   );

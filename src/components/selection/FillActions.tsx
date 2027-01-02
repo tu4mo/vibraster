@@ -1,5 +1,6 @@
+import { EraserIcon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
 import { Button, Group } from "@mantine/core";
-import { IconEraser } from "@tabler/icons-react";
 
 import type { Editor } from "../../editor/Editor.ts";
 import { ColorButton } from "../color/ColorButton.tsx";
@@ -30,7 +31,7 @@ export function FillActions({ editor, fillColor, onFillColorChange }: Props) {
         variant="subtle"
         color="red"
         size="compact-sm"
-        leftSection={<IconEraser size={16} />}
+        leftSection={<HugeiconsIcon icon={EraserIcon} size={16} strokeWidth={2} />}
         onClick={() => editor.deleteSelection()}
       >
         Delete

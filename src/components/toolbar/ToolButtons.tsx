@@ -1,13 +1,14 @@
+import { MoveIcon, SquareDashedIcon, ZoomInIcon } from "@hugeicons/core-free-icons";
+import type { IconSvgElement } from "@hugeicons/react";
 import { Stack } from "@mantine/core";
-import { type Icon, IconArrowsMove, IconMarquee2, IconZoomIn } from "@tabler/icons-react";
 
 import type { Tool } from "./tool.ts";
 import { ToolbarButton } from "./ToolbarButton.tsx";
 
-const TOOLS: { value: Tool; label: string; shortcut: string; icon: Icon }[] = [
-  { value: "select", label: "Rectangle select", shortcut: "M", icon: IconMarquee2 },
-  { value: "move", label: "Move selection", shortcut: "V", icon: IconArrowsMove },
-  { value: "zoom", label: "Zoom (⌥-click to zoom out)", shortcut: "Z", icon: IconZoomIn },
+const TOOLS: { value: Tool; label: string; shortcut: string; icon: IconSvgElement }[] = [
+  { value: "select", label: "Rectangle select", shortcut: "M", icon: SquareDashedIcon },
+  { value: "move", label: "Move selection", shortcut: "V", icon: MoveIcon },
+  { value: "zoom", label: "Zoom (⌥-click to zoom out)", shortcut: "Z", icon: ZoomInIcon },
 ];
 
 type Props = {

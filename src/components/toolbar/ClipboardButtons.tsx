@@ -1,4 +1,4 @@
-import { IconClipboard, IconCopy } from "@tabler/icons-react";
+import { ClipboardPasteIcon, Copy01Icon } from "@hugeicons/core-free-icons";
 
 import type { Editor } from "../../editor/Editor.ts";
 import { useEditorVersion } from "../../editor/useEditorVersion.ts";
@@ -22,12 +22,12 @@ export function ClipboardButtons({ editor, hasImage, onCopy, onPaste }: Props) {
       <ToolbarButton
         label={editor.selection ? "Copy" : "Copy image"}
         shortcut="⌘C"
-        icon={IconCopy}
+        icon={Copy01Icon}
         onClick={onCopy}
         disabled={!hasImage}
       />
       {/* Enabled without an image: pasting one opens it. */}
-      <ToolbarButton label="Paste" shortcut="⌘V" icon={IconClipboard} onClick={onPaste} />
+      <ToolbarButton label="Paste" shortcut="⌘V" icon={ClipboardPasteIcon} onClick={onPaste} />
     </ToolbarGroup>
   );
 }

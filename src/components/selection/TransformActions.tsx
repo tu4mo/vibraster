@@ -1,36 +1,37 @@
-import { ActionIcon, Group } from "@mantine/core";
 import {
-  IconFlipHorizontal,
-  IconFlipVertical,
-  IconRotate2,
-  IconRotateClockwise2,
-} from "@tabler/icons-react";
+  FlipHorizontalIcon,
+  FlipVerticalIcon,
+  RotateCcwSquareIcon,
+  RotateCwSquareIcon,
+} from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ActionIcon, Group } from "@mantine/core";
 
 import type { Editor } from "../../editor/Editor.ts";
 import { Tip } from "../ui/Tip.tsx";
 
-const ICON = { size: 16, stroke: 1.75 };
+const ICON = { size: 16, strokeWidth: 1.75 };
 
 /** Move tool actions, each turning the selected pixels in place. */
 const TRANSFORMS = [
   {
     label: "Flip horizontally",
-    icon: IconFlipHorizontal,
+    icon: FlipHorizontalIcon,
     run: (e: Editor) => e.flipSelection("horizontal"),
   },
   {
     label: "Flip vertically",
-    icon: IconFlipVertical,
+    icon: FlipVerticalIcon,
     run: (e: Editor) => e.flipSelection("vertical"),
   },
   {
     label: "Rotate left",
-    icon: IconRotate2,
+    icon: RotateCcwSquareIcon,
     run: (e: Editor) => e.rotateSelection("counterclockwise"),
   },
   {
     label: "Rotate right",
-    icon: IconRotateClockwise2,
+    icon: RotateCwSquareIcon,
     run: (e: Editor) => e.rotateSelection("clockwise"),
   },
 ];
@@ -39,10 +40,10 @@ const TRANSFORMS = [
 export function TransformActions({ editor }: { editor: Editor }) {
   return (
     <Group gap={2} wrap="nowrap">
-      {TRANSFORMS.map(({ label, icon: Icon, run }) => (
+      {TRANSFORMS.map(({ label, icon, run }) => (
         <Tip key={label} label={label} position="top">
           <ActionIcon variant="subtle" color="gray" aria-label={label} onClick={() => run(editor)}>
-            <Icon {...ICON} />
+            <HugeiconsIcon icon={icon} {...ICON} />
           </ActionIcon>
         </Tip>
       ))}

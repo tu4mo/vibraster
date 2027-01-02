@@ -1,4 +1,4 @@
-import { IconFrame, IconResize } from "@tabler/icons-react";
+import { FrameIcon, SquareArrowExpand01Icon } from "@hugeicons/core-free-icons";
 
 import { ToolbarButton } from "./ToolbarButton.tsx";
 import { ToolbarGroup } from "./ToolbarGroup.tsx";
@@ -15,13 +15,13 @@ export function ImageButtons({ hasImage, onImageSize, onCanvasSize }: Props) {
     <ToolbarGroup label="Image">
       <ToolbarButton
         label="Image size…"
-        icon={IconResize}
+        icon={SquareArrowExpand01Icon}
         onClick={onImageSize}
         disabled={!hasImage}
       />
       <ToolbarButton
         label="Canvas size…"
-        icon={IconFrame}
+        icon={FrameIcon}
         onClick={onCanvasSize}
         disabled={!hasImage}
       />

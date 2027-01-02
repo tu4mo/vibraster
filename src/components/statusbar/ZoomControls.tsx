@@ -1,5 +1,6 @@
+import { MinusSignIcon, PlusSignIcon, SearchFocusIcon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
 import { ActionIcon, Button, Group } from "@mantine/core";
-import { IconMinus, IconPlus, IconZoomScan } from "@tabler/icons-react";
 
 import { Tip } from "../ui/Tip.tsx";
 
@@ -24,7 +25,7 @@ export function ZoomControls({ zoom, disabled, onZoomBy, onActualSize, onFit }: 
           onClick={() => onZoomBy(-1)}
           disabled={disabled}
         >
-          <IconMinus size={14} />
+          <HugeiconsIcon icon={MinusSignIcon} size={14} strokeWidth={2} />
         </ActionIcon>
       </Tip>
       <Tip label="Actual size" position="top">
@@ -49,7 +50,7 @@ export function ZoomControls({ zoom, disabled, onZoomBy, onActualSize, onFit }: 
           onClick={() => onZoomBy(1)}
           disabled={disabled}
         >
-          <IconPlus size={14} />
+          <HugeiconsIcon icon={PlusSignIcon} size={14} strokeWidth={2} />
         </ActionIcon>
       </Tip>
       <Tip label="Fit to window" shortcut="⌘0" position="top">
@@ -61,7 +62,7 @@ export function ZoomControls({ zoom, disabled, onZoomBy, onActualSize, onFit }: 
           onClick={onFit}
           disabled={disabled}
         >
-          <IconZoomScan size={14} />
+          <HugeiconsIcon icon={SearchFocusIcon} size={14} strokeWidth={2} />
         </ActionIcon>
       </Tip>
     </Group>

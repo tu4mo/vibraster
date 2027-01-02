@@ -1,4 +1,4 @@
-import { IconArrowBackUp, IconArrowForwardUp } from "@tabler/icons-react";
+import { Undo03Icon, Redo03Icon } from "@hugeicons/core-free-icons";
 
 import type { Editor } from "../../editor/Editor.ts";
 import { useEditorVersion } from "../../editor/useEditorVersion.ts";
@@ -14,14 +14,14 @@ export function HistoryButtons({ editor }: { editor: Editor }) {
       <ToolbarButton
         label="Undo"
         shortcut="⌘Z"
-        icon={IconArrowBackUp}
+        icon={Undo03Icon}
         onClick={() => editor.undo()}
         disabled={!editor.canUndo}
       />
       <ToolbarButton
         label="Redo"
         shortcut="⇧⌘Z"
-        icon={IconArrowForwardUp}
+        icon={Redo03Icon}
         onClick={() => editor.redo()}
         disabled={!editor.canRedo}
       />
